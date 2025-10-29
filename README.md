@@ -1,2 +1,3 @@
 # -LLM-Based-Email-Phishing-Filter
+This project leverages BERT for text classification and GPT-4 for intelligent summarization and auto-response generation. The system is designed to help organizations detect malicious emails, reduce phishing success rates, and automate response workflows to enhance data security and employee awareness.
 Fine-tuned a BERT model on 50K phishing and legitimate emails for text classification.  Integrated GPT-4 to auto-summarize risky emails and recommend user responses.  Achieved 96% phishing detection accuracy, reducing employee click-through rate by 60%.  Built an admin panel to review and train the model on new phishing patterns.
